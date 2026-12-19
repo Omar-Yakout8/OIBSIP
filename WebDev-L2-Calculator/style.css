@@ -1,0 +1,99 @@
+/*General Styles*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: linear-gradient(135deg, #1e293b, #0f172a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Main Container */
+.main{
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 320px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.main__title{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Display */
+.display{
+    margin-bottom: 20px;
+}
+
+/* Display Input */
+.display__input{
+    width: 100%;
+    height: 70px;
+    padding: 15px;
+    font-size: 28px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0f172a;
+    color: #fff;
+    text-align: right;
+}
+
+/* Buttons */
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button{
+    height: 60px;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0f172a;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: #475569;
+    transform: scale(1.05);
+}
+
+/* Specific Button Styles */
+.clear{
+    background-color: #ef4444;
+}
+.clear:hover{
+    background-color: #dc2626;
+}
+
+
+.equal{
+    grid-row: span 2;
+    height: auto;
+    background-color: #10b981;
+}
+.equal:hover{
+    background-color: #059669;
+}
+
+
+.zero{
+    grid-column: span 2;
+}
+
+
