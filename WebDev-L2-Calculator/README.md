@@ -6,7 +6,7 @@ A responsive calculator web application developed as part of the Oasis Infobyte 
 The calculator performs basic arithmetic operations through an interactive interface built using HTML, CSS, and vanilla JavaScript.
 
 ## Demo
-- Demo Video / LinkedIn Post: 
+- Demo Video / LinkedIn Post: https://lnkd.in/p/easV5Urz
 
 ## Screenshots
 | Default | Calculation | Division by zero |
