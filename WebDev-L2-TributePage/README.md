@@ -15,7 +15,7 @@ The page introduces Dr. Zewail through a hero section, biography, timeline, achi
 ## Screenshots
 | Hero | Biography | TimeLine | Achievement | Footer
 |---|---|---|---|---|
-| ![Hero](screenshots/HeroSection.png) | ![Biography](screenshots/Biography.png) | ![TimeLine](TimeLine.png) |![Achievement](screenshots/Achievement.png) |  ![Footer](Footer.png) |
+| ![Hero](screenshots/HeroSection.png) | ![Biography](screenshots/Biography.png) | ![TimeLine](screenshots/TimeLine.png) |![Achievement](screenshots/Achievement.png) |  ![Footer](screenshots/Footer.png) |
 
 ## Image Attribution
 
