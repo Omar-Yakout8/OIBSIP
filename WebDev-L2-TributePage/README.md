@@ -10,7 +10,7 @@ The page introduces Dr. Zewail through a hero section, biography, timeline, achi
 
 
 ## Demo
-- Demo Video / LinkedIn Post:
+- Demo Video / LinkedIn Post: https://lnkd.in/p/er-KNeMY
 
 ## Screenshots
 | Hero | Biography | TimeLine | Achievement | Footer
