@@ -9,7 +9,7 @@ This project was created as **Level 2 – Task 3** for the **Oasis Infobyte Web 
 The application allows users to add, edit, complete, and delete tasks through a simple interface. It separates pending and completed tasks, displays task counts and timestamps, and uses browser LocalStorage to preserve tasks after refreshing the page.
 
 ## Demo
-- Demo Video / LinkedIn Post: Coming Soon
+- Demo Video / LinkedIn Post: https://lnkd.in/p/e_UrsKNh
 
 ## Screenshots
 | Dashboard | Pending Tasks | Completed Tasks |
