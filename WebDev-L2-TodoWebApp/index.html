@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daily Tasks | To-Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Daily<span>Tasks</span></a>
+
+            <div class="header-date" id="currentDate">
+                Stay organized. Stay productive.
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <section class="welcome-section">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+                <h1>Make today <span>count.</span></h1>
+                <p class="welcome-description">
+                    Keep track of your tasks and get things done, one step at a time.
+                </p>
+            </div>
+        </section>
+
+        <section class="task-input-section">
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    aria-label="New task"
+                >
+
+                <button type="submit" id="addTaskBtn">
+                    + Add Task
+                </button>
+            </form>
+        </section>
+
+        <section class="task-section">
+
+            <div class="section-heading">
+                <h2>Pending Tasks</h2>
+                <span class="task-count" id="pendingCount">0 tasks</span>
+            </div>
+
+            <ul class="task-list" id="pendingTasks"></ul>
+
+            <p class="empty-state" id="pendingEmpty">
+                No pending tasks. You're all caught up!
+            </p>
+
+        </section>
+
+        <section class="task-section completed-section">
+
+            <div class="section-heading">
+                <h2>Completed Tasks</h2>
+                <span class="task-count" id="completedCount">0 tasks</span>
+            </div>
+
+            <ul class="task-list" id="completedTasks"></ul>
+
+            <p class="empty-state" id="completedEmpty">
+                Completed tasks will appear here.
+            </p>
+
+        </section>
+
+        <footer class="footer">
+            <p>Small steps every day lead to big results.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

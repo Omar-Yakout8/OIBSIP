@@ -1,0 +1,346 @@
+/* 1. CSS Reset & Variables*/
+
+:root {
+    --color-background: #f7f5f0;
+    --color-surface: #ffffff;
+    --color-primary: #b85c38;
+    --color-primary-hover: #984729;
+    --color-text: #252525;
+    --color-text-muted: #77736e;
+    --color-border: #e7e2da;
+    --color-completed: #6d8b74;
+
+    --font-main: "Segoe UI", Arial, sans-serif;
+
+    --radius-small: 4px;
+    --radius-medium: 8px;
+
+    --transition: 0.2s ease;
+}
+
+/* 2. Global Reset*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. Global Styles*/
+
+.main-content{
+    flex: 1;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 4. Page Container*/
+
+.container {
+    width: min(100% - 2rem, 1100px);
+    margin-inline: auto;
+}
+
+/* 5. Header*/
+
+.header {
+    padding: clamp(16px, 3vw, 24px) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+}
+
+.logo {
+    font-size: clamp(20px, 2.5vw, 24px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: var(--color-primary);
+}
+
+.header-date {
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
+/* 6. Welcome Section*/
+
+.welcome-section {
+    padding: clamp(28px, 5vw, 48px) 0 24px;
+}
+
+.eyebrow {
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.welcome-section h1 {
+    font-size: clamp(29px, 4vw, 42px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.welcome-section h1 span {
+    color: var(--color-primary);
+}
+
+.welcome-description {
+    color: var(--color-text-muted);
+    font-size: clamp(14px, 2vw, 16px);
+    margin-top: 12px;
+}
+
+/* 7. Task Input Section*/
+
+.task-input-section {
+    margin-bottom: clamp(28px, 4vw, 40px);
+}
+
+#taskForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 650px;
+}
+
+#taskInput {
+    flex: 1 1 280px;
+    min-width: 0;
+    padding: 14px 16px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-small);
+    outline: none;
+    transition: border-color var(--transition);
+}
+
+#taskInput:focus {
+    border-color: var(--color-primary);
+}
+
+#taskInput::placeholder {
+    color: #aaa49c;
+}
+
+#addTaskBtn {
+    flex: 1 1 auto;
+    padding: 14px 22px;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-small);
+    font-weight: 600;
+    transition: background-color var(--transition);
+}
+
+#addTaskBtn:hover {
+    background-color: var(--color-primary-hover);
+}
+
+/* 8. Task Sections*/
+
+.task-section {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+    padding: clamp(18px, 3vw, 28px);
+    margin-bottom: clamp(16px, 3vw, 24px);
+}
+
+/* 9. Section Heading*/
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    font-size: clamp(18px, 2.5vw, 22px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.task-count {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    background-color: var(--color-background);
+    padding: 5px 12px;
+    border-radius: var(--radius-small);
+    white-space: nowrap;
+}
+
+/* 10. Task List*/
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* 11. Task Items */
+
+.task-item {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 18px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+    transition: border-color var(--transition);
+}
+
+.task-item:hover {
+    border-color: #d8c9bd;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.completed-task .task-text {
+    color: var(--color-text-muted);
+    text-decoration: line-through;
+}
+
+
+/* 12. Task Action Buttons */
+
+.task-item button {
+    padding: 7px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-small);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color var(--transition),
+                border-color var(--transition),
+                color var(--transition);
+}
+
+.task-item button:hover {
+    background-color: var(--color-background);
+    border-color: var(--color-primary);
+}
+
+.task-item .complete-btn {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+}
+
+.task-item .complete-btn:hover {
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+}
+
+.task-item .delete-btn:hover {
+    color: #b33a32;
+    border-color: #b33a32;
+}
+
+/* 13. Task Info and Actions*/
+
+.task-info {
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 8px 16px;
+flex: 1 1 250px;
+min-width: 0;
+}
+
+.task-actions {
+display: flex;
+align-items: center;
+justify-content: flex-start;
+gap: 8px;
+flex: 0 1 auto;
+}
+
+/* 14. Task Timestamps */
+
+.task-date,
+.completed-date {
+    font-size: 12px;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+}
+
+.completed-date {
+    color: var(--color-completed);
+}
+
+/* 15. Empty States*/
+
+.empty-state {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    padding: 20px 0 8px;
+}
+
+.completed-section {
+    margin-bottom: clamp(28px, 4vw, 40px);
+}
+
+/* 16. Footer*/
+
+.footer {
+    padding: 24px 16px;
+    text-align: center;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    border-top: 1px solid var(--color-border);
+    margin-top: 40px;
+}
